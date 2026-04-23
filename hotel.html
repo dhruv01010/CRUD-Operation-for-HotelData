@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotal Data</title>
+    <link rel="stylesheet" href="hotel.css">
+</head>
+
+<body>
+    <div class="container">
+        <form id="hotelForm">
+            <h2>Hotel Information</h2>
+
+            <div class="form-group">
+                <label for="name"><span>Name : </span></label>
+                <input type="text" id="name" required>
+            </div>
+
+            <div class="form-group">
+                <br><label for="country"><span>Country : </span></label>
+                <select name="country" id="country" required>
+                    <option value="" disabled name="country" selected>Select Country</option>
+                    <option value="ind">India</option>
+                    <option value="pak">Pakistan</option>
+                    <option value="usa">America</option>
+                    <option value="aus">Australia</option>
+                    <option value="can">Canada</option>
+                    <option value="afg">Afghanistan</option>
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <br><label for="adrs"><span>Address : </span></label>
+                <textarea id="adrs" required></textarea>
+            </div>
+
+            <div class="form-group full-width">
+                <br><label for="star"><span>Stars : </span></label>
+                <div class="option-row">
+                    <input type="radio" name="star" id="1" value="1" required><label for="1">1⭐</label>
+                    <input type="radio" name="star" id="2" value="2" required><label for="2">2⭐</label>
+                    <input type="radio" name="star" id="3" value="3" required><label for="3">3⭐</label>
+                    <input type="radio" name="star" id="4" value="4" required><label for="4">4⭐</label>
+                    <input type="radio" name="star" id="5" value="5" required><label for="5">5⭐</label>
+                </div>
+            </div>
+
+            <div class="form-group full-width">
+                <br><label><span>Accommodation : </span></label>
+                <div class="option-row">
+                    <input type="checkbox" name="accommodation[]" id="ac" value="AC"><label for="ac">AC</label>
+                    <input type="checkbox" name="accommodation[]" id="n-ac" value="Non-AC"><label
+                        for="n-ac">Non-AC</label>
+                    <input type="checkbox" name="accommodation[]" id="park" value="Parking"><label
+                        for="park">Parking</label>
+                    <input type="checkbox" name="accommodation[]" id="wifi" value="Wi-Fi"><label
+                        for="wifi">Wi-Fi</label>
+                </div>
+            </div>
+
+            <br><button type="submit">Submit</button>
+        </form>
+        <br><br><br>
+        <table border=1 id="dataTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Address</th>
+                    <th>Star</th>
+                    <th>Country</th>
+                    <th>Accommodation</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="hotel.js"></script>
+</body>
+
+</html>
